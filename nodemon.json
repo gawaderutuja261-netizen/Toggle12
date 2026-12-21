@@ -1,0 +1,21 @@
+{
+  "watch": [
+    "server.js",
+    "config",
+    "controllers",
+    "middleware",
+    "models",
+    "routes",
+    "utils",
+    ".env"
+  ],
+  "ignore": [
+    ".server.lock",
+    ".mongodb-data/*",
+    ".mongodb-binaries/*",
+    "tests/*",
+    "node_modules/*"
+  ],
+  "ext": "js,json,env",
+  "delay": "400"
+}
