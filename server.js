@@ -56,7 +56,6 @@ app.use(
 
 app.use(express.json({ limit: '1mb' }));
 
-<<<<<<< HEAD
 if (process.env.NODE_ENV !== 'test') {
   app.use((req, res, next) => {
     const start = Date.now();
@@ -66,9 +65,6 @@ if (process.env.NODE_ENV !== 'test') {
     next();
   });
 }
-
-=======
->>>>>>> 783462539d8e64b8972919290c2f7d50aa0df8e8
 // Health check endpoint (always responds even while MongoDB is reconnecting)
 app.get('/api/health', (req, res) => {
   const database = getDbStatus();
