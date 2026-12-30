@@ -1,0 +1,6 @@
+.env
+node_modules/
+.mongodb-binaries/
+.mongodb-data/
+.server.lock
+npm-debug.log*
